@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ประวัติส่วนตัว - นิว</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&family=Sarabun:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    * { font-family: 'Sarabun', sans-serif; }
+    .kanit { font-family: 'Kanit', sans-serif; }
+    .profile-card {
+      background: linear-gradient(135deg, #ec4899 0%, #f43f5e 100%);
+    }
+    .glass-card {
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(10px);
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    }
+    .section-title::after {
+      content: '';
+      position: absolute;
+      bottom: -4px;
+      left: 0;
+      width: 40px;
+      height: 3px;
+      background: linear-gradient(90deg, #ec4899, #f43f5e);
+      border-radius: 2px;
+    }
+  </style>
+</head>
+<body class="bg-gradient-to-br from-pink-50 via-rose-100 to-pink-100 min-h-screen py-8 px-4">
+
+  <div class="max-w-4xl mx-auto">
+
+    <!-- Header -->
+    <header class="text-center mb-10">
+      <h1 class="kanit text-5xl font-bold bg-gradient-to-r from-rose-500 to-pink-600 bg-clip-text text-transparent">
+        ประวัติส่วนตัว
+      </h1>
+      <p class="text-slate-500 mt-2">Personal Profile</p>
+    </header>
+
+    <!-- Profile Card -->
+    <div class="glass-card rounded-3xl overflow-hidden mb-10 shadow-2xl">
+      <div class="profile-card p-8 flex flex-col md:flex-row items-center gap-8">
+        <div class="w-48 h-48 rounded-full overflow-hidden border-4 border-white/30">
+          <img src="1.jpg" alt="นิว" class="w-full h-full object-cover">
+        </div>
+        <div class="text-white text-center md:text-left">
+          <h2 class="text-4xl font-bold">ชื่อนิภัทร เพียดจันทร์</h2>
+          <p class="text-xl mt-3">ชื่อเล่น: นิว</p>
+        </div>
+      </div>
+
+      <div class="p-8 grid md:grid-cols-2 gap-6 text-slate-700">
+        <div>
+          <p class="font-medium flex items-center gap-2"><span class="text-2xl">🎂</span> อายุ</p>
+          <p class="text-lg">19 ปี</p>
+        </div>
+        <div>
+          <p class="font-medium flex items-center gap-2"><span class="text-2xl">🏠</span> ที่อยู่</p>
+          <p class="text-lg">บ้านหนองนาโคก บ้านเลขที่ 165/4 ต.โนนทองหลาง อ.บัวใหญ่ จ.นครราชสีมา</p>
+        </div>
+        <div class="md:col-span-2">
+          <p class="font-medium flex items-center gap-2"><span class="text-2xl">🎓</span> สถานศึกษาเดิม</p>
+          <p class="text-lg">โรงเรียนบ้านหนองนาโคกไผ่ล้อมสามัคคี</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ผลงาน -->
+    <div class="glass-card rounded-3xl p-8 shadow-2xl">
+      <h2 class="kanit text-3xl font-semibold text-slate-800 mb-8 text-center section-title">ผลงานและกิจกรรม</h2>
+      <div class="grid md:grid-cols-2 gap-8">
+        <!-- แต่ละการ์ดผลงาน -->
+        <div class="bg-white/80 rounded-2xl p-6 shadow-lg hover:shadow-xl transition">
+          <img src="4.jpg" alt="จิตอาสา" class="w-full h-48 object-cover rounded-xl mb-4">
+          <h3 class="font-medium text-slate-700">จิตอาสาทำความสะอาด</h3>
+        </div>
+        <div class="bg-white/80 rounded-2xl p-6 shadow-lg hover:shadow-xl transition">
+          <img src="5.jpg" alt="ประกอบปลั๊ก" class="w-full h-48 object-cover rounded-xl mb-4">
+          <h3 class="font-medium text-slate-700">ประกอบปลั๊กไฟเพื่อชุมชน</h3>
+        </div>
+        <div class="bg-white/80 rounded-2xl p-6 shadow-lg hover:shadow-xl transition">
+          <img src="3.jpg" alt="งานนอกสถานที่" class="w-full h-48 object-cover rounded-xl mb-4">
+          <h3 class="font-medium text-slate-700">ออกทำงานนอกสถานที่และดูแลลูกค้า</h3>
+        </div>
+        <div class="bg-white/80 rounded-2xl p-6 shadow-lg hover:shadow-xl transition">
+          <img src="2.jpg" alt="เอกสาร" class="w-full h-48 object-cover rounded-xl mb-4">
+          <h3 class="font-medium text-slate-700">งานเอกสารในสถานประกอบการ</h3>
+        </div>
+      </div>
+    </div>
+
+    <footer class="text-center mt-12 text-slate-500">
+      <p>สร้างด้วย ❤️ แค่เชื่อมั่น และลงมือทำ</p>
+    </footer>
+
+  </div>
+</body>
+</html>
